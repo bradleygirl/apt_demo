@@ -1,4 +1,23 @@
 node_modules/
 .cache/
 public
+# Build artifacts and temporary files
+/public
+.cache/
+
+
 src/gatsby-types.d.ts
+
+# Dependency-related files
+/node_modules
+yarn-error.log
+npm-debug.log*
+
+# Environment variables
+.env*
+
+# IDE/OS specific files
+.DS_Store
+.vscode/
+.idea/
+.cursorrules/
